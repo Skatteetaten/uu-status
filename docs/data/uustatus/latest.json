@@ -926,18 +926,19 @@
       "name": "Skatteetatens API'er",
       "domain": "uustatus.no",
       "title": "Tilgjengelighetserklæring for Skatteetatens API'er | uustatus",
-      "updatedAt": "2025-12-22",
+      "updatedAt": "2026-11-27",
       "nonConformities": [
         "1.1.1",
         "1.3.1",
         "1.4.10",
-        "1.4.12",
         "1.4.3",
         "2.4.1",
+        "2.4.3",
         "3.1.2",
-        "4.1.2"
+        "4.1.2",
+        "4.1.3"
       ],
-      "totalNonConformities": 8
+      "totalNonConformities": 9
     },
     {
       "url": "https://uustatus.no/nb/erklaringer/publisert/90be03a3-13e4-4979-8c88-f38727fb77e0",

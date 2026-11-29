@@ -1,0 +1,23 @@
+{
+  "urls": [
+    {
+      "url": "https://uustatus.no/nb/erklaringer/publisert/1db8195e-6e45-45b4-8209-c5abccf480f1",
+      "name": "Skatteetatens API'er",
+      "domain": "uustatus.no",
+      "title": "Tilgjengelighetserklæring for Skatteetatens API'er | uustatus",
+      "updatedAt": "2026-11-27",
+      "nonConformities": [
+        "1.1.1",
+        "1.3.1",
+        "1.4.10",
+        "1.4.3",
+        "2.4.1",
+        "2.4.3",
+        "3.1.2",
+        "4.1.2",
+        "4.1.3"
+      ],
+      "totalNonConformities": 9
+    }
+  ]
+}
