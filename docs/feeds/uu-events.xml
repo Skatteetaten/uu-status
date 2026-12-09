@@ -5,7 +5,14 @@
     <link>https://skatteetaten.github.io/uu-status/</link>
     <description>Reelle endringer i Skatteetatens tilgjengelighetserklæringer. Hvert element har hendelsen som kompakt JSON i description. Rene tidsstempelendringer i kilden gir aldri en hendelse.</description>
     <language>nb</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:29:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:30:17 GMT</lastBuildDate>
+    <item>
+      <title>Ny erklæring: Digital plattforminformasjon – rapportering av tredjepartsopplysninger</title>
+      <link>https://uustatus.no/nb/erklaringer/publisert/178cb112-908e-4cb1-af5e-731bcf022d78</link>
+      <guid isPermaLink="false">cd088857ea7bde2aebc873089e62709a78373d04</guid>
+      <pubDate>Wed, 09 Dec 2026 01:30:17 GMT</pubDate>
+      <description>{"schemaVersion":"1.0.0","eventId":"cd088857ea7bde2aebc873089e62709a78373d04","eventType":"declaration_created","declarationId":"178cb112-908e-4cb1-af5e-731bcf022d78","title":"Digital plattforminformasjon – rapportering av tredjepartsopplysninger","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/178cb112-908e-4cb1-af5e-731bcf022d78","changedFields":["totalNonConformities","active"],"previousValues":null,"currentValues":{"totalNonConformities":0,"active":true},"addedNonConformities":[],"removedNonConformities":[],"detectedAt":"2026-12-09T01:30:17Z","deadline":"2027-12-07"}</description>
+    </item>
     <item>
       <title>Endret erklæring: Skatteetatens API'er</title>
       <link>https://uustatus.no/nb/erklaringer/publisert/1db8195e-6e45-45b4-8209-c5abccf480f1</link>
@@ -1748,13 +1755,6 @@
       <guid isPermaLink="false">74cad243a70f346d0fbc8a3de04c6f3a1e12a3f1</guid>
       <pubDate>Sat, 10 Jan 2026 02:14:12 GMT</pubDate>
       <description>{"schemaVersion":"1.0.0","eventId":"74cad243a70f346d0fbc8a3de04c6f3a1e12a3f1","eventType":"declaration_created","declarationId":"46f94252-a1d0-4161-9192-5fe073f98228","title":"Melding om kildeskatt på renter, royalty og leiebetalinger","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/46f94252-a1d0-4161-9192-5fe073f98228","changedFields":["totalNonConformities","nonConformities","active"],"previousValues":null,"currentValues":{"totalNonConformities":3,"active":true},"addedNonConformities":["1.3.1","1.4.10","2.4.3"],"removedNonConformities":[],"detectedAt":"2026-01-10T02:13:50Z","deadline":"2027-01-10"}</description>
-    </item>
-    <item>
-      <title>Ny erklæring: Tredjepartsopplysninger - boligsparing for ungdom</title>
-      <link>https://uustatus.no/nb/erklaringer/publisert/46477ae1-0ba8-46bc-a2f4-2591f9b60593</link>
-      <guid isPermaLink="false">a7d01279ac884de6ee6f5429ca896ac4432230a1</guid>
-      <pubDate>Sat, 10 Jan 2026 02:14:11 GMT</pubDate>
-      <description>{"schemaVersion":"1.0.0","eventId":"a7d01279ac884de6ee6f5429ca896ac4432230a1","eventType":"declaration_created","declarationId":"46477ae1-0ba8-46bc-a2f4-2591f9b60593","title":"Tredjepartsopplysninger - boligsparing for ungdom","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/46477ae1-0ba8-46bc-a2f4-2591f9b60593","changedFields":["totalNonConformities","active"],"previousValues":null,"currentValues":{"totalNonConformities":0,"active":true},"addedNonConformities":[],"removedNonConformities":[],"detectedAt":"2026-01-10T02:13:50Z","deadline":"2027-01-10"}</description>
     </item>
   </channel>
 </rss>

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "source": "https://skatteetaten.github.io/uu-status/",
-  "count": 127,
+  "count": 128,
   "declarations": [
     {
       "declarationId": "00318500-e9c5-48c0-9400-e06daf2407dd",
@@ -141,6 +141,19 @@
       "deadline": "2027-08-24",
       "sourceUpdatedAt": "2026-08-24",
       "lastMeaningfulChangeAt": "2026-08-25T01:58:25Z",
+      "active": true,
+      "removedAt": null
+    },
+    {
+      "declarationId": "178cb112-908e-4cb1-af5e-731bcf022d78",
+      "title": "Digital plattforminformasjon – rapportering av tredjepartsopplysninger",
+      "declarationUrl": "https://uustatus.no/nb/erklaringer/publisert/178cb112-908e-4cb1-af5e-731bcf022d78",
+      "status": "I samsvar",
+      "nonConformities": [],
+      "totalNonConformities": 0,
+      "deadline": "2027-12-07",
+      "sourceUpdatedAt": "2026-12-07",
+      "lastMeaningfulChangeAt": "2026-12-09T01:30:17Z",
       "active": true,
       "removedAt": null
     },
