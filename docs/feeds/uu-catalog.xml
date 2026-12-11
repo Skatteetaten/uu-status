@@ -5,7 +5,7 @@
     <link>https://skatteetaten.github.io/uu-status/</link>
     <description>Maskinlesbar katalog over Skatteetatens tilgjengelighetserklæringer. Hvert element har katalogposten som kompakt JSON i description. Datakontrakt: https://skatteetaten.github.io/uu-status/data/subscriptions/declarations.json</description>
     <language>nb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:30:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:34:16 GMT</lastBuildDate>
     <item>
       <title>Merverdiavgifts­håndboken</title>
       <link>https://uustatus.no/nb/erklaringer/publisert/00318500-e9c5-48c0-9400-e06daf2407dd</link>
@@ -59,8 +59,8 @@
       <title>Digital plattforminformasjon – rapportering av tredjepartsopplysninger</title>
       <link>https://uustatus.no/nb/erklaringer/publisert/178cb112-908e-4cb1-af5e-731bcf022d78</link>
       <guid isPermaLink="false">178cb112-908e-4cb1-af5e-731bcf022d78</guid>
-      <pubDate>Wed, 09 Dec 2026 01:30:17 GMT</pubDate>
-      <description>{"declarationId":"178cb112-908e-4cb1-af5e-731bcf022d78","title":"Digital plattforminformasjon – rapportering av tredjepartsopplysninger","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/178cb112-908e-4cb1-af5e-731bcf022d78","status":"I samsvar","nonConformities":[],"totalNonConformities":0,"deadline":"2027-12-07","sourceUpdatedAt":"2026-12-07","lastMeaningfulChangeAt":"2026-12-09T01:30:17Z","active":true,"removedAt":null}</description>
+      <pubDate>Fri, 11 Dec 2026 01:34:16 GMT</pubDate>
+      <description>{"declarationId":"178cb112-908e-4cb1-af5e-731bcf022d78","title":"Digital plattforminformasjon – rapportering av tredjepartsopplysninger","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/178cb112-908e-4cb1-af5e-731bcf022d78","status":"Delvis i samsvar","nonConformities":["1.3.1","1.4.10","1.4.12","2.4.3","3.1.1","4.1.3"],"totalNonConformities":6,"deadline":"2027-12-09","sourceUpdatedAt":"2026-12-09","lastMeaningfulChangeAt":"2026-12-11T01:34:16Z","active":true,"removedAt":null}</description>
     </item>
     <item>
       <title>Skriv til oss</title>
@@ -179,7 +179,7 @@
       <link>https://uustatus.no/nb/erklaringer/publisert/33bbae96-f021-4376-9623-252af28581f7</link>
       <guid isPermaLink="false">33bbae96-f021-4376-9623-252af28581f7</guid>
       <pubDate>Wed, 25 Nov 2026 07:19:26 GMT</pubDate>
-      <description>{"declarationId":"33bbae96-f021-4376-9623-252af28581f7","title":"Innsenders oversikt","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/33bbae96-f021-4376-9623-252af28581f7","status":"I samsvar","nonConformities":[],"totalNonConformities":0,"deadline":"2027-11-24","sourceUpdatedAt":"2026-11-24","lastMeaningfulChangeAt":"2026-11-25T07:19:26Z","active":true,"removedAt":null}</description>
+      <description>{"declarationId":"33bbae96-f021-4376-9623-252af28581f7","title":"Innsenders oversikt","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/33bbae96-f021-4376-9623-252af28581f7","status":"I samsvar","nonConformities":[],"totalNonConformities":0,"deadline":"2027-12-09","sourceUpdatedAt":"2026-12-09","lastMeaningfulChangeAt":"2026-11-25T07:19:26Z","active":true,"removedAt":null}</description>
     </item>
     <item>
       <title>A-meldingen for arbeid i hjemmet</title>
