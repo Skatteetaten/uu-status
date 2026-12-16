@@ -897,19 +897,15 @@
   {
     "url": "https://uustatus.no/nb/erklaringer/publisert/d2995a2d-ed89-4ac2-9012-92ea6492028a",
     "name": "Min side - Eiendommer",
-    "codes": [
-      "2.4.4"
-    ],
-    "nonConformities": [
-      "2.4.4"
-    ],
-    "totalNonConformities": 1,
-    "updatedAt": "2026-06-02",
+    "codes": [],
+    "nonConformities": [],
+    "totalNonConformities": 0,
+    "updatedAt": "2026-12-14",
     "opprettet": "2026-04-27",
-    "deadline": "2027-06-02",
+    "deadline": "2027-12-14",
     "title": "Tilgjengelighetserklæring for Min side - Eiendommer | uustatus",
     "domain": "uustatus.no",
-    "samsvarsstatus": "Delvis i samsvar"
+    "samsvarsstatus": "I samsvar"
   },
   {
     "url": "https://uustatus.no/nb/erklaringer/publisert/4fd1edd9-7157-4e62-bd8c-63a991c4102a",

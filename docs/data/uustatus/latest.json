@@ -575,11 +575,9 @@
       "name": "Min side - Eiendommer",
       "domain": "uustatus.no",
       "title": "Tilgjengelighetserklæring for Min side - Eiendommer | uustatus",
-      "updatedAt": "2026-06-02",
-      "nonConformities": [
-        "2.4.4"
-      ],
-      "totalNonConformities": 1
+      "updatedAt": "2026-12-14",
+      "nonConformities": [],
+      "totalNonConformities": 0
     },
     {
       "url": "https://uustatus.no/nb/erklaringer/publisert/4fd1edd9-7157-4e62-bd8c-63a991c4102a",
