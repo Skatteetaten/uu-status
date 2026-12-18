@@ -5,7 +5,14 @@
     <link>https://skatteetaten.github.io/uu-status/</link>
     <description>Reelle endringer i Skatteetatens tilgjengelighetserklæringer. Hvert element har hendelsen som kompakt JSON i description. Rene tidsstempelendringer i kilden gir aldri en hendelse.</description>
     <language>nb</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:30:05 GMT</lastBuildDate>
+    <item>
+      <title>Endret erklæring: Skatt delegering</title>
+      <link>https://uustatus.no/nb/erklaringer/publisert/a220a476-5308-4a4f-91f8-2589cfb4cd52</link>
+      <guid isPermaLink="false">574eb50083c18848e9396088c2f3241f1dca1201</guid>
+      <pubDate>Fri, 18 Dec 2026 01:30:05 GMT</pubDate>
+      <description>{"schemaVersion":"1.0.0","eventId":"574eb50083c18848e9396088c2f3241f1dca1201","eventType":"declaration_changed","declarationId":"a220a476-5308-4a4f-91f8-2589cfb4cd52","title":"Skatt delegering","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/a220a476-5308-4a4f-91f8-2589cfb4cd52","changedFields":["totalNonConformities","nonConformities","sourceUpdatedAt","deadline"],"previousValues":{"totalNonConformities":6,"sourceUpdatedAt":"2026-01-29","deadline":"2027-01-29"},"currentValues":{"totalNonConformities":1,"sourceUpdatedAt":"2026-12-16","deadline":"2027-12-16"},"addedNonConformities":[],"removedNonConformities":["1.3.1","2.4.2","2.4.3","4.1.2","4.1.3"],"detectedAt":"2026-12-18T01:30:05Z","deadline":"2027-12-16"}</description>
+    </item>
     <item>
       <title>Endret erklæring: Min side - Eiendommer</title>
       <link>https://uustatus.no/nb/erklaringer/publisert/d2995a2d-ed89-4ac2-9012-92ea6492028a</link>
@@ -1748,13 +1755,6 @@
       <guid isPermaLink="false">644c61abb1a242303fd291bb76030d4018314089</guid>
       <pubDate>Sat, 10 Jan 2026 02:14:16 GMT</pubDate>
       <description>{"schemaVersion":"1.0.0","eventId":"644c61abb1a242303fd291bb76030d4018314089","eventType":"declaration_created","declarationId":"4d87bd2a-a5d3-4b8e-ae7a-1212fb6e2811","title":"Attest for skatt og avgift","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/4d87bd2a-a5d3-4b8e-ae7a-1212fb6e2811","changedFields":["totalNonConformities","active"],"previousValues":null,"currentValues":{"totalNonConformities":0,"active":true},"addedNonConformities":[],"removedNonConformities":[],"detectedAt":"2026-01-10T02:13:50Z","deadline":"2027-01-10"}</description>
-    </item>
-    <item>
-      <title>Ny erklæring: Søknad om dagsoppgjør eller månedsoppgjør</title>
-      <link>https://uustatus.no/nb/erklaringer/publisert/4d3f5dbd-e902-48a6-aa6e-0b0533a5de9b</link>
-      <guid isPermaLink="false">8e94c98caba1074dbbdf86cc3576dca85e7efa88</guid>
-      <pubDate>Sat, 10 Jan 2026 02:14:15 GMT</pubDate>
-      <description>{"schemaVersion":"1.0.0","eventId":"8e94c98caba1074dbbdf86cc3576dca85e7efa88","eventType":"declaration_created","declarationId":"4d3f5dbd-e902-48a6-aa6e-0b0533a5de9b","title":"Søknad om dagsoppgjør eller månedsoppgjør","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/4d3f5dbd-e902-48a6-aa6e-0b0533a5de9b","changedFields":["totalNonConformities","active"],"previousValues":null,"currentValues":{"totalNonConformities":0,"active":true},"addedNonConformities":[],"removedNonConformities":[],"detectedAt":"2026-01-10T02:13:50Z","deadline":"2027-01-10"}</description>
     </item>
   </channel>
 </rss>

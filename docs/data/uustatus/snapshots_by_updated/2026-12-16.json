@@ -1,0 +1,15 @@
+{
+  "urls": [
+    {
+      "url": "https://uustatus.no/nb/erklaringer/publisert/a220a476-5308-4a4f-91f8-2589cfb4cd52",
+      "name": "Skatt delegering",
+      "domain": "uustatus.no",
+      "title": "Tilgjengelighetserklæring for Skatt delegering | uustatus",
+      "updatedAt": "2026-12-16",
+      "nonConformities": [
+        "3.3.2"
+      ],
+      "totalNonConformities": 1
+    }
+  ]
+}
