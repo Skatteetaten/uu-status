@@ -5,7 +5,7 @@
     <link>https://skatteetaten.github.io/uu-status/</link>
     <description>Maskinlesbar katalog over Skatteetatens tilgjengelighetserklæringer. Hvert element har katalogposten som kompakt JSON i description. Datakontrakt: https://skatteetaten.github.io/uu-status/data/subscriptions/declarations.json</description>
     <language>nb</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:30:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:30:06 GMT</lastBuildDate>
     <item>
       <title>Merverdiavgifts­håndboken</title>
       <link>https://uustatus.no/nb/erklaringer/publisert/00318500-e9c5-48c0-9400-e06daf2407dd</link>
@@ -108,8 +108,8 @@
       <title>Internasjonal rapportering CRS/FATCA</title>
       <link>https://uustatus.no/nb/erklaringer/publisert/23a46c06-1d7f-46ce-aff3-ff2367d9f86f</link>
       <guid isPermaLink="false">23a46c06-1d7f-46ce-aff3-ff2367d9f86f</guid>
-      <pubDate>Wed, 11 Mar 2026 02:15:57 GMT</pubDate>
-      <description>{"declarationId":"23a46c06-1d7f-46ce-aff3-ff2367d9f86f","title":"Internasjonal rapportering CRS/FATCA","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/23a46c06-1d7f-46ce-aff3-ff2367d9f86f","status":"Delvis i samsvar","nonConformities":["3.1.1"],"totalNonConformities":1,"deadline":"2027-03-10","sourceUpdatedAt":"2026-03-10","lastMeaningfulChangeAt":"2026-03-11T02:15:57Z","active":true,"removedAt":null}</description>
+      <pubDate>Sat, 19 Dec 2026 01:30:06 GMT</pubDate>
+      <description>{"declarationId":"23a46c06-1d7f-46ce-aff3-ff2367d9f86f","title":"Internasjonal rapportering CRS/FATCA","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/23a46c06-1d7f-46ce-aff3-ff2367d9f86f","status":"Delvis i samsvar","nonConformities":["1.3.1","3.1.1","3.1.2"],"totalNonConformities":3,"deadline":"2027-12-17","sourceUpdatedAt":"2026-12-17","lastMeaningfulChangeAt":"2026-12-19T01:30:06Z","active":true,"removedAt":null}</description>
     </item>
     <item>
       <title>Oppdrags- og arbeidsforholdsregisteret</title>
