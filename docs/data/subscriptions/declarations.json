@@ -609,16 +609,12 @@
       "declarationUrl": "https://uustatus.no/nb/erklaringer/publisert/46f94252-a1d0-4161-9192-5fe073f98228",
       "status": "Delvis i samsvar",
       "nonConformities": [
-        "1.3.1",
-        "1.4.10",
-        "1.4.3",
-        "2.4.3",
         "4.1.2"
       ],
-      "totalNonConformities": 5,
-      "deadline": "2027-09-29",
-      "sourceUpdatedAt": "2026-09-29",
-      "lastMeaningfulChangeAt": "2026-09-30T01:49:30Z",
+      "totalNonConformities": 1,
+      "deadline": "2027-12-18",
+      "sourceUpdatedAt": "2026-12-18",
+      "lastMeaningfulChangeAt": "2026-12-20T01:30:08Z",
       "active": true,
       "removedAt": null
     },
@@ -1859,8 +1855,8 @@
       "status": "I samsvar",
       "nonConformities": [],
       "totalNonConformities": 0,
-      "deadline": "2027-08-17",
-      "sourceUpdatedAt": "2026-08-17",
+      "deadline": "2027-12-18",
+      "sourceUpdatedAt": "2026-12-18",
       "lastMeaningfulChangeAt": "2026-08-19T01:58:41Z",
       "active": true,
       "removedAt": null

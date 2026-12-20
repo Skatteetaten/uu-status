@@ -5,7 +5,14 @@
     <link>https://skatteetaten.github.io/uu-status/</link>
     <description>Reelle endringer i Skatteetatens tilgjengelighetserklæringer. Hvert element har hendelsen som kompakt JSON i description. Rene tidsstempelendringer i kilden gir aldri en hendelse.</description>
     <language>nb</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:30:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:30:08 GMT</lastBuildDate>
+    <item>
+      <title>Endret erklæring: Melding om kildeskatt på renter, royalty og leiebetalinger</title>
+      <link>https://uustatus.no/nb/erklaringer/publisert/46f94252-a1d0-4161-9192-5fe073f98228</link>
+      <guid isPermaLink="false">a61d9b3c2f5a86fe506eff0bfc886ac0d680969a</guid>
+      <pubDate>Sun, 20 Dec 2026 01:30:08 GMT</pubDate>
+      <description>{"schemaVersion":"1.0.0","eventId":"a61d9b3c2f5a86fe506eff0bfc886ac0d680969a","eventType":"declaration_changed","declarationId":"46f94252-a1d0-4161-9192-5fe073f98228","title":"Melding om kildeskatt på renter, royalty og leiebetalinger","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/46f94252-a1d0-4161-9192-5fe073f98228","changedFields":["totalNonConformities","nonConformities","sourceUpdatedAt","deadline"],"previousValues":{"totalNonConformities":5,"sourceUpdatedAt":"2026-09-29","deadline":"2027-09-29"},"currentValues":{"totalNonConformities":1,"sourceUpdatedAt":"2026-12-18","deadline":"2027-12-18"},"addedNonConformities":[],"removedNonConformities":["1.3.1","1.4.10","1.4.3","2.4.3"],"detectedAt":"2026-12-20T01:30:08Z","deadline":"2027-12-18"}</description>
+    </item>
     <item>
       <title>Endret erklæring: Internasjonal rapportering CRS/FATCA</title>
       <link>https://uustatus.no/nb/erklaringer/publisert/23a46c06-1d7f-46ce-aff3-ff2367d9f86f</link>
@@ -1748,13 +1755,6 @@
       <guid isPermaLink="false">48d6d88f279ef2ea43384d4a6f876282ee1fa352</guid>
       <pubDate>Sat, 10 Jan 2026 02:14:18 GMT</pubDate>
       <description>{"schemaVersion":"1.0.0","eventId":"48d6d88f279ef2ea43384d4a6f876282ee1fa352","eventType":"declaration_created","declarationId":"4fd1edd9-7157-4e62-bd8c-63a991c4102a","title":"Min skatt og mine skattedokumenter","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/4fd1edd9-7157-4e62-bd8c-63a991c4102a","changedFields":["totalNonConformities","nonConformities","active"],"previousValues":null,"currentValues":{"totalNonConformities":1,"active":true},"addedNonConformities":["2.4.2"],"removedNonConformities":[],"detectedAt":"2026-01-10T02:13:50Z","deadline":"2027-01-10"}</description>
-    </item>
-    <item>
-      <title>Ny erklæring: Innsyn etter personopplysningsloven</title>
-      <link>https://uustatus.no/nb/erklaringer/publisert/4ef4a04a-0461-4234-aef3-540d8970fd55</link>
-      <guid isPermaLink="false">ab99d938ee46380c2cbad065c76f997d1266dc92</guid>
-      <pubDate>Sat, 10 Jan 2026 02:14:17 GMT</pubDate>
-      <description>{"schemaVersion":"1.0.0","eventId":"ab99d938ee46380c2cbad065c76f997d1266dc92","eventType":"declaration_created","declarationId":"4ef4a04a-0461-4234-aef3-540d8970fd55","title":"Innsyn etter personopplysningsloven","declarationUrl":"https://uustatus.no/nb/erklaringer/publisert/4ef4a04a-0461-4234-aef3-540d8970fd55","changedFields":["totalNonConformities","nonConformities","active"],"previousValues":null,"currentValues":{"totalNonConformities":6,"active":true},"addedNonConformities":["1.3.1","3.2.1","3.2.2","3.3.1","3.3.2","3.3.3"],"removedNonConformities":[],"detectedAt":"2026-01-10T02:13:50Z","deadline":"2027-01-10"}</description>
     </item>
   </channel>
 </rss>
